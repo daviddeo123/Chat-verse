@@ -1,0 +1,17 @@
+{
+  "name": "chatverse",
+  "version": "1.0.0",
+  "description": "A real-time entertainment chat platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.1"
+  }
+}
